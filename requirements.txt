@@ -1,0 +1,11 @@
+# Dependencias para el Agente de IA con Herramientas
+# Instalar con: pip install -r requirements.txt
+
+# API de OpenAI para el agente de IA
+openai>=1.0.0
+
+# Manejo de variables de entorno
+python-dotenv>=1.0.0
+
+# Peticiones HTTP para consultar APIs externas (OpenWeatherMap)
+requests>=2.31.0
